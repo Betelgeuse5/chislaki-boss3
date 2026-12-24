@@ -1,0 +1,5 @@
+,sepal_length,sepal_width,petal_length,petal_width
+sepal_length,1.0,-0.11756978,0.87175378,0.81794113
+sepal_width,-0.11756978,1.0,-0.4284401,-0.36612593
+petal_length,0.87175378,-0.4284401,1.0,0.96286543
+petal_width,0.81794113,-0.36612593,0.96286543,1.0

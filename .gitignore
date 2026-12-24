@@ -1,0 +1,11 @@
+.DS_Store
+.idea/
+.vscode/
+.venv/
+venv/
+.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.zip
